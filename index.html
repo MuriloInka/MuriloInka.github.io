@@ -128,8 +128,13 @@ document.getElementById("ano").textContent = new Date().getFullYear();
 const aviso = document.querySelector(".aviso");
 document.querySelectorAll(".copiar").forEach(b => b.addEventListener("click", async () => {
   const email = b.dataset.email, nome = b.textContent;
-  try { await navigator.clipboard.writeText(email); b.textContent = "Copiado!"; aviso.textContent = "E-mail copiado: " + email; }
-  catch { b.textContent = email; aviso.textContent = email; }
+  let ok = false;
+  try { await navigator.clipboard.writeText(email); ok = true; }
+  catch { // navegador sem permissão: copia pelo jeito antigo
+    const t = Object.assign(document.createElement("textarea"), { value: email }); t.setAttribute("readonly", ""); t.style.position = "fixed"; t.style.opacity = "0";
+    document.body.append(t); t.select(); try { ok = document.execCommand("copy"); } catch {} t.remove();
+  }
+  b.textContent = ok ? "Copiado!" : email; aviso.textContent = ok ? "E-mail copiado: " + email : email;
   setTimeout(() => { b.textContent = nome; aviso.textContent = ""; }, 2200);
 }));
 </script>
