@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Murilo — portfólio</title>
+<meta name="description" content="Construo sistemas e automações. Estudante de Engenharia da Computação no RS.">
+<meta property="og:title" content="Murilo — portfólio">
+<meta property="og:description" content="Jarvis, SaneMap e outros projetos de desenvolvimento e automação.">
+<meta property="og:image" content="img/escritorio.webp">
+<meta name="theme-color" content="#f2efe8">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter+Tight:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<a class="pular" href="#lista">Pular para os projetos</a>
+
+<header class="barra">
+  <span class="rec"><i aria-hidden="true"></i>Disponível para estágio</span>
+  <nav aria-label="Principal"><a href="#lista">Projetos</a><a href="#contato">Contato</a></nav>
+</header>
+
+<main>
+  <section class="abertura" aria-labelledby="nome">
+    <h1 id="nome">Murilo</h1>
+    <div class="grade">
+      <p class="rotulo">Engenharia da Computação<br>Rio Grande do Sul</p>
+      <p class="frase">Construo sistemas e automações que resolvem problema de verdade, do banco de dados até a tela.</p>
+      <ul class="links">
+        <li><a href="mailto:muriloemsilva@gmail.com">E-mail <span aria-hidden="true">↗</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="lista" class="lista" aria-label="Lista de projetos">
+    <p class="rotulo cabeca"><span>Nº</span><span>Projeto</span><span class="some">O que é</span><span class="some">Ano</span></p>
+    <a href="#jarvis"><span>01</span><span>Jarvis</span><span class="some">Assistente de voz com IA</span><span class="some">2026</span></a>
+    <a href="#sanemap"><span>02</span><span>SaneMap</span><span class="some">App de denúncias de saneamento</span><span class="some">2026</span></a>
+  </section>
+
+  <article id="jarvis" class="projeto">
+    <header class="titulo"><span class="tc">01 · 00:00:01:24</span><div class="nome"><img class="logo" src="img/logo-jarvis.png" alt="Logo do Jarvis" width="512" height="512"><h2>Jarvis</h2></div></header>
+    <div class="corpo">
+      <div class="texto">
+        <p class="olho">Eu falo "Jarvis" e ele responde.</p>
+        <p>Comecei querendo um assistente que entendesse português de verdade. Hoje ele mexe no meu PC, toca música, cuida de timers e tarefas, e chama uma equipe de agentes que pesquisam, editam e organizam coisas por mim.</p>
+        <p>Usei ferramentas de IA como apoio no desenvolvimento. Construindo ele, aprendi Python, automação e a fazer sistemas diferentes conversarem entre si.</p>
+        <p class="rotulo">Python · JavaScript · Claude · reconhecimento de voz · Windows</p>
+      </div>
+      <figure class="foto grande">
+        <img src="img/escritorio.webp" alt="Escritório em pixel art com os agentes do Jarvis, cada um na sua sala; dois estão trabalhando nos computadores." loading="lazy" width="1600" height="808">
+        <figcaption><b>fig. 1</b> Os agentes moram na minha área de trabalho e aparecem trabalhando quando o Jarvis passa uma tarefa.</figcaption>
+      </figure>
+      <figure class="foto">
+        <img src="img/ilha-jarvis.webp" alt="Ilha do Jarvis no topo da tela, com a esfera de partículas e os botões Falar, Parar e Dormir." loading="lazy" width="620" height="262">
+        <figcaption><b>fig. 2</b> A ilha no topo da tela.</figcaption>
+      </figure>
+      <figure class="foto">
+        <img src="img/ilha-musica.webp" alt="Ilha do Jarvis mostrando a música tocando, com capa, barra de progresso e controles." loading="lazy" width="620" height="262">
+        <figcaption><b>fig. 3</b> Música com o som de verdade nas barras.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <article id="sanemap" class="projeto">
+    <header class="titulo"><span class="tc">02 · 00:00:02:10</span><div class="nome"><img class="logo" src="img/logo-sanemap.svg" alt="Logo do SaneMap" width="64" height="64"><h2>SaneMap</h2></div></header>
+    <div class="corpo">
+      <div class="texto">
+        <p class="olho">Esgoto aberto vira um ponto no mapa.</p>
+        <p>Trabalho de faculdade, em grupo, em que eu fiz o app inteiro: telas, design e código. A ideia é deixar qualquer morador de Santa Cruz do Sul denunciar problema de saneamento no endereço exato, e os vizinhos apoiarem a denúncia.</p>
+        <p class="rotulo">JavaScript · Tailwind · Leaflet · OpenStreetMap</p>
+      </div>
+      <figure class="foto grande clara">
+        <img src="img/sanemap.webp" alt="Três telas do SaneMap: mapa de Santa Cruz do Sul com denúncias, escolha da categoria de uma nova denúncia e painel do usuário." loading="lazy" width="1230" height="810">
+        <figcaption><b>fig. 4</b> Mapa, nova denúncia e painel. Mapa © colaboradores do OpenStreetMap.</figcaption>
+      </figure>
+    </div>
+  </article>
+
+  <aside class="nota" aria-label="Outras experiências">
+    <span class="tc">Também</span>
+    <div class="nota-corpo">
+      <p><b>Mubis</b> Implantei e configurei esse ERP online para gráficas e comunicação visual, encaixando o sistema na rotina de quem usa todo dia. O sistema não era meu; fazer ele funcionar na empresa, sim.</p>
+      <p><b>Elementar</b> Trabalho como editor de vídeo e designer. É de onde vem o olho para interface e para detalhe que levo para o código.</p>
+    </div>
+  </aside>
+
+  <section id="contato" class="contato">
+    <p class="rotulo">Estágio ou vaga júnior em desenvolvimento e automação</p>
+    <a class="enorme" href="mailto:muriloemsilva@gmail.com">Vamos conversar <span aria-hidden="true">↗</span></a>
+    <p class="rotulo">Remoto · Porto Alegre · Santa Cruz do Sul · Vera Cruz</p>
+  </section>
+</main>
+
+<footer class="rodape"><span>Murilo</span><span>© <span id="ano">2026</span></span></footer>
+<script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+</body>
+</html>
