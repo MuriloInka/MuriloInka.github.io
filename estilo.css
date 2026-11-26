@@ -73,3 +73,8 @@ h1, h2, h3, .marca { font-family: Newsreader, Georgia, serif; font-weight: 600; 
   .secao { padding: 56px 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+button.botao { background: #fff; color: var(--tinta); font-family: inherit; cursor: pointer; }
+.contato .acoes::after { content: "muriloemsilva@gmail.com"; align-self: center; margin-left: 6px; font-size: 15px; color: var(--suave); }
+.aviso { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); margin: 0; padding: 0; background: var(--tinta); color: #fff; border-radius: 10px; font-size: 14px; }
+.aviso:not(:empty) { padding: 10px 16px; }

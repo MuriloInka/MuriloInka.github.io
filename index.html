@@ -35,7 +35,8 @@
       <h1>Desenvolvo sistemas e automações que tiram trabalho repetitivo das pessoas.</h1>
       <p class="resumo">Meu projeto principal é o Jarvis, um assistente de voz que controla meu computador e distribui tarefas entre agentes. Também fiz o SaneMap, um app de denúncias de saneamento, e implantei um ERP numa empresa. Procuro estágio ou vaga júnior em desenvolvimento e automação.</p>
       <ul class="acoes">
-        <li><a class="botao principal" href="mailto:muriloemsilva@gmail.com">Enviar e-mail</a></li>
+        <li><a class="botao principal" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=muriloemsilva@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noopener">Enviar e-mail</a></li>
+        <li><button class="botao copiar" type="button" data-email="muriloemsilva@gmail.com">Copiar e-mail</button></li>
         <li><a class="botao" href="https://www.linkedin.com/in/muriloemsilva/" target="_blank" rel="noopener">LinkedIn</a></li>
         <li><a class="botao" href="https://github.com/MuriloInka" target="_blank" rel="noopener">GitHub</a></li>
       </ul>
@@ -113,13 +114,24 @@
     <h2 id="t-contato" class="titulo-secao">Contato</h2>
     <p class="convite">Tem uma vaga de estágio ou júnior, ou um processo que poderia ser automatizado? Vamos conversar.</p>
     <ul class="acoes">
-      <li><a class="botao principal" href="mailto:muriloemsilva@gmail.com">muriloemsilva@gmail.com</a></li>
+      <li><a class="botao principal" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=muriloemsilva@gmail.com&amp;su=Contato%20pelo%20portf%C3%B3lio" target="_blank" rel="noopener">Enviar e-mail</a></li>
+      <li><button class="botao copiar" type="button" data-email="muriloemsilva@gmail.com">Copiar e-mail</button></li>
       <li><a class="botao" href="https://www.linkedin.com/in/muriloemsilva/" target="_blank" rel="noopener">LinkedIn</a></li>
     </ul>
   </section>
 </main>
 
 <footer class="rodape largura"><span>Murilo Mello da Silva</span><span>© <span id="ano">2026</span></span></footer>
-<script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+<p class="aviso" role="status" aria-live="polite"></p>
+<script>
+document.getElementById("ano").textContent = new Date().getFullYear();
+const aviso = document.querySelector(".aviso");
+document.querySelectorAll(".copiar").forEach(b => b.addEventListener("click", async () => {
+  const email = b.dataset.email, nome = b.textContent;
+  try { await navigator.clipboard.writeText(email); b.textContent = "Copiado!"; aviso.textContent = "E-mail copiado: " + email; }
+  catch { b.textContent = email; aviso.textContent = email; }
+  setTimeout(() => { b.textContent = nome; aviso.textContent = ""; }, 2200);
+}));
+</script>
 </body>
 </html>
